@@ -16,6 +16,8 @@ The server listens on port `3000` by default. Set `PORT` to use another port.
 Open `http://localhost:3000/` to verify the server is reachable; this logs a
 request in the terminal. Check readiness at `http://localhost:3000/healthz`.
 
+Please follow the steps to connect to the GitHub App.
+
 ## Connect a GitHub App
 
 1. In the GitHub App settings, set the webhook URL to the publicly reachable
@@ -37,3 +39,4 @@ npm test
 ```
 
 This is all about the readme file to understand this repo.
+
